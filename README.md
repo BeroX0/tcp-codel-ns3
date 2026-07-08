@@ -30,9 +30,9 @@ This folder contains the ns-3 simulation and analysis scripts used in the projec
 
 This prints a SUMMARY,... line and writes a FlowMonitor XML file into results/.
 
-To repeat all parameter combinations, use the shell loop from the report and collect all output in /reprot
+To repeat all parameter combinations, use the shell loop from the report and collect all output in /report
 
-##How to analyse the results
+## How to analyse the results
 
 1. Parse FlowMonitor XML and build summary.csv:
 
